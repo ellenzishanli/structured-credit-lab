@@ -1,0 +1,8 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+# dashboard (Module 4)
+streamlit>=1.30
+# dev / tests
+pytest>=7.0

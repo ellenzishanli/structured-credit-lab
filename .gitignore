@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Data: gated GSE files and FRED cache should not be committed
+data_files/raw/
+data_files/cache/
+
+# Generated artifacts
+outputs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
